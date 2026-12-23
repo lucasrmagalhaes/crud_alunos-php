@@ -53,3 +53,12 @@ php spark migrate:create alunos
 ```
 
 ---
+
+### Configuração
+
+```bash
+composer install
+cp env.example .env   # preencha os dados do seu MySQL
+php spark migrate
+php spark serve
+```
