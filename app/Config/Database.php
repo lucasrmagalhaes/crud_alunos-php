@@ -32,10 +32,10 @@ class Database extends Config
      */
     public $default = [
         'DSN'      => '',
-        'hostname' => 'us-cdbr-east-05.cleardb.net',
-        'username' => 'bdfe631ae9b732',
-        'password' => 'ab412d11',
-        'database' => 'heroku_8ee9d4655b4d649',
+        'hostname' => 'localhost',
+        'username' => 'root',
+        'password' => '',
+        'database' => 'crud_alunos',
         'DBDriver' => 'MySQLi',
         'DBPrefix' => '',
         'pConnect' => false,
